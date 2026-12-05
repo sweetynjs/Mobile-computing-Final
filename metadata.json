@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Collaborative Task Management System",
+  "description": "Capstone project web application implementing Mobile Computing & Connectivity, 4G/5G Network Log Services, Mobile Routing, and Offline Synchronization with Multithreading, complete with live datasets and source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
